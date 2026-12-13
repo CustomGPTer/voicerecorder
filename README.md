@@ -12,18 +12,38 @@
 
 Voice Recorder opens to one big record button and keeps recording with the screen off. Five modes and five formats, bookmarks, crash-safe recording, offline transcription, a full editor, a widget and a quick settings tile, with light, dark and AMOLED themes.
 
-- One big record button on first opening, like the recorder you know
-- Five modes: Standard, Interview, Meeting, Voice note and Music
-- Record to M4A, WAV, FLAC, Opus or MP3, at the quality you choose
-- Bookmarks, pause and resume, and crash-safe recording that survives a flat battery or a crash
-- Built-in offline transcription, searchable from the list
-- Full editor: trim, cut, fades, noise reduction and volume levelling
-- Playback speed, skip silence, A–B loop, earpiece playback, a 30-day recycle bin and storage management
-- Home-screen widget, quick settings tile, scheduled recording and an optional app lock
-- Light, dark and AMOLED themes with 8 accent colours
-- No internet permission, no adverts, no tracking
+### Recording
 
-> **Please read before you download:** Recording people is covered by UK law. Read before you record others. [What the law says](https://torusapps.com/law/#voicerecorder).
+- **Records with the screen off:** A foreground recording keeps going when the screen is off or you switch apps, with Pause, Bookmark and Stop in the notification and on the lock screen.
+- **Five modes:** Standard, Interview (stereo, for two people facing each other), Meeting (picks up voices from across the room), Voice note (live noise reduction) and Music (no processing, full range).
+- **Five formats:** M4A, WAV, FLAC, Opus and MP3, each at the quality you pick. M4A at 128 kbps and 48 kHz is the default.
+- **Crash-safe:** Every recording is written to storage as it goes. If the phone crashes or the battery dies, the recording is put back together next time you open the app.
+- **Bookmarks:** Mark a moment while recording or playing, give it a name, and jump straight back to it.
+- **Calls pause it:** An incoming call pauses the recording and it carries on afterwards. Block calls while recording is in Settings.
+
+### Playing and editing
+
+- **Playback your way:** Change the speed without changing the pitch, skip silence, A–B repeat, skip back and forward, and play through the earpiece.
+- **Full editor:** Trim, cut out parts, fade in and out, reduce background noise, and even out the volume. Save over the original or as a new recording.
+- **Offline transcription:** Built-in speech to text turns a recording into a transcript with times, on your phone. Search finds recordings by what was said.
+- **Background playback:** Keeps playing with the screen off, with controls in the notification and from headphones.
+
+### Library
+
+- **Sort and find:** Grouped by month, with search, favourites, colour labels and your own categories.
+- **Recycle bin:** Deleted recordings stay for 30 days, so nothing is lost by mistake.
+- **Manage storage:** See what your recordings take up and what is free on the phone, find the largest recordings, empty the recycle bin and clear temporary files.
+- **Other recordings:** Shows recordings from other apps on your phone too, and imports any sound file.
+- **Share:** Send a recording, its transcript or a zip of several at once.
+
+### Quick start and options
+
+- **Widget, tile and shortcut:** Start a recording from the home screen, the quick settings panel or a long press on the app icon. A headset button pauses and resumes.
+- **Schedule a recording:** Set a time and it starts by itself.
+- **Auto-stop and splitting:** Stop after a set time, or split long recordings into parts with no gap between them.
+- **Pause during silence:** Voice-activated recording skips the quiet stretches and starts again when someone speaks.
+- **Themes:** Follow the phone, or choose light, dark or AMOLED, with 8 accent colours.
+- **App lock:** Optional fingerprint or PIN lock.
 
 ## Download the Voice Recorder APK
 
