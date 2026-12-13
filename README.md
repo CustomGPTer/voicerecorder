@@ -45,6 +45,8 @@ Voice Recorder opens to one big record button and keeps recording with the scree
 - **Themes:** Follow the phone, or choose light, dark or AMOLED, with 8 accent colours.
 - **App lock:** Optional fingerprint or PIN lock.
 
+> **Please read before you download:** Recording people is covered by UK law. Read before you record others. [What the law says](https://torusapps.com/law/#voicerecorder).
+
 ## Download the Voice Recorder APK
 
 - **Official download:** [torusapps.com/voicerecorder](https://torusapps.com/voicerecorder/), where you confirm you have read the note above before the APK downloads.
